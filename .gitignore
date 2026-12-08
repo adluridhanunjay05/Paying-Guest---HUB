@@ -1,0 +1,24 @@
+
+# Maven
+target/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Java
+*.class
+
+# Logs
+*.log
+
+# Environment secrets
+.env
+application-local.properties
